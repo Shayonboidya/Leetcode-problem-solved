@@ -543,6 +543,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/Shayonboidya/Leetcode-problem-solved/tree/master/0079-word-search) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/Shayonboidya/Leetcode-problem-solved/tree/master/0111-minimum-depth-of-binary-tree) |
 | [1267-count-servers-that-communicate](https://github.com/Shayonboidya/Leetcode-problem-solved/tree/master/1267-count-servers-that-communicate) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Shayonboidya/Leetcode-problem-solved/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3310-remove-methods-from-project](https://github.com/Shayonboidya/Leetcode-problem-solved/tree/master/3310-remove-methods-from-project) |
@@ -550,6 +551,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0111-minimum-depth-of-binary-tree](https://github.com/Shayonboidya/Leetcode-problem-solved/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/Shayonboidya/Leetcode-problem-solved/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Shayonboidya/Leetcode-problem-solved/tree/master/1096-brace-expansion-ii) |
 | [1267-count-servers-that-communicate](https://github.com/Shayonboidya/Leetcode-problem-solved/tree/master/1267-count-servers-that-communicate) |
@@ -596,10 +598,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0111-minimum-depth-of-binary-tree](https://github.com/Shayonboidya/Leetcode-problem-solved/tree/master/0111-minimum-depth-of-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Shayonboidya/Leetcode-problem-solved/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
 | ------- |
+| [0111-minimum-depth-of-binary-tree](https://github.com/Shayonboidya/Leetcode-problem-solved/tree/master/0111-minimum-depth-of-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Shayonboidya/Leetcode-problem-solved/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Geometry
 |  |
