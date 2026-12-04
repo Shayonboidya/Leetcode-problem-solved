@@ -1,27 +1,29 @@
 class Solution {
 public:
-    void helper(int n, int open, int close,vector<string> &ans, string &s ){
-        if(open == n && close == n){
+    vector<string> ans;
+    int N;
+    void solved(string s, int l, int r) {
+        if (l == N && r == N) {
             ans.push_back(s);
             return;
         }
 
-        if(open < n){
+        if (l < N) {
             s.push_back('(');
-            helper(n,open+1, close, ans,s);
+            solved(s , l + 1, r);
             s.pop_back();
         }
-        if(close < open){
+        if (l > r) {
             s.push_back(')');
-            helper(n, open, close+1, ans, s);
+            solved(s , l, r + 1);
             s.pop_back();
         }
         return;
     }
     vector<string> generateParenthesis(int n) {
-        vector<string> ans;
+        N = n;
         string s;
-        helper(n, 0,0,ans,s);
+        solved(s, 0, 0);
         return ans;
     }
 };
